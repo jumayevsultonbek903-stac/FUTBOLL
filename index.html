@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futbol Markazi - Live Scores, Statistika va Yangiliklar</title>
+    <!-- Asosiy stillar -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Dark mode uchun lokal saqlashni tekshirish (ekranda miltillashni oldini olish uchun) -->
+    <script>
+        (function() {
+            const currentTheme = localStorage.getItem('theme');
+            if (currentTheme) {
+                document.documentElement.setAttribute('data-theme', currentTheme);
+            }
+        })();
+    </script>
+    <!-- FontAwesome ikonkalari -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sarlavha (Header) -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="Futbol Logo">
+                    <span>FUTBOL MARKAZI</span>
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active">Bosh sahifa</a></li>
+                    <li><a href="matches.html">O'yinlar</a></li>
+                    <li><a href="stats.html">Statistika</a></li>
+                    <li><a href="news.html">Yangiliklar</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn">
+                    <i class="fas fa-moon theme-icon"></i>
+                </button>
+                <button class="menu-toggle icon-btn d-md-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Qahramon Bo'limi (Hero Section) - image_1.png va image_2.png dan ilhomlangan -->
+    <section class="hero-section" style="background-image: url('assets/images/hero-bg.jpg');">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Together We Rise!</h1>
+                <p>A new season. A stronger squad. The same goal - <strong>victory</strong>.</p>
+                <a href="matches.html" class="btn btn-primary">O'yinlar Taqvimini Ko'rish</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jonli Hisoblar (Live Scores) Banneri - image_3.png dan ilhomlangan -->
+    <section class="live-scores-section">
+        <div class="container">
+            <h2 class="section-title">Jonli O'yinlar</h2>
+            <div class="live-matches-grid" id="live-matches">
+                <!-- JS orqali to'ldiriladi -->
+                <div class="live-match-card match-loading">
+                    YUKLANMOQDA...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eng Muhim Yangiliklar Slayderi (Featured News Slider) - image_0.png dan ilhomlangan -->
+    <section class="news-slider-section">
+        <div class="container news-container">
+            <h2 class="section-title">Muhim Yangiliklar</h2>
+            <div class="slider-wrapper">
+                <div class="news-slider" id="news-slider">
+                    <!-- JS orqali to'ldiriladi (soxta ma'lumotlar) -->
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-prev icon-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-next icon-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quyi Sarlavha (Footer) -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-links">
+                <div class="logo-footer logo">
+                    <a href="index.html">
+                        <img src="assets/images/logo.png" alt="Futbol Logo">
+                    </img src="assets/images/logo.png" alt="Futbol Logo">
+                    <span>FUTBOL MARKAZI</span>
+                    </a>
+                </div>
+                <ul class="quick-links">
+                    <li><a href="matches.html">O'yinlar</a></li>
+                    <li><a href="stats.html">Statistika</a></li>
+                    <li><a href="news.html">Yangiliklar</a></li>
+                    <li><a href="#">Aloqa</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Futbol Markazi. Barcha huquqlar himoyalangan.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Asosiy skript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
